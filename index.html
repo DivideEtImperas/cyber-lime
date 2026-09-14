@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang=="ru">
+<html lang="ru">
 
 <head>
 	<meta charset="UTF-8">
@@ -15,144 +15,201 @@
 <body>
 
 	<header class="header">
-		<div class="" container header__inner">
+		<div class="container header__inner">
 
 			<a class="logo" href="#hero">
-				CYBER<span>//LIME</span>
+				<span class="logo__icon">ϟ</span>
+				<span class="logo__text">
+					CYBER<span>LIME</span>
+				</span>
 			</a>
 
-			<nav class="nav" rial-lable="Основная навигация">
+			<nav class="nav" aria-label="Основная навигация">
 				<ul class="nav__list">
-					<li class="" nav__item">
-						<a class="nav__link" href="#about">Обо мне</a>
+					<li>
+						<a class="nav__link nav__link--active" href="#hero">
+							Главная
+						</a>
 					</li>
 
-					<li class="" nav__item">
-						<a class="nav__link" href="#services">Услуги</a>
+					<li>
+						<a class="nav__link" href="#about">
+							Обо мне
+						</a>
 					</li>
 
-					<li class="" nav__item">
-						<a class="nav__link" href="#portfolio">Портфолио</a>
+					<li>
+						<a class="nav__link" href="#services">
+							Услуги
+						</a>
 					</li>
 
-					<li class="" nav__item">
-						<a class="nav__link" href="#contacts">Контакты</a>
+					<li>
+						<a class="nav__link" href="#portfolio">
+							Портфолио
+						</a>
 					</li>
 
+					<li>
+						<a class="nav__link" href="#contacts">
+							Контакты
+						</a>
+					</li>
 				</ul>
 			</nav>
 
-			<a class="header_button" href="#contacts">Связаться</a>
+			<a class="header__contact" href="#contacts" aria-label="Связаться">
+				<span></span>
+			</a>
 
 		</div>
 	</header>
 
 	<main>
 		<section class="hero" id="hero">
+
+
 			<div class="container hero__inner">
+
 				<div class="hero__content">
+
 					<p class="hero__eyebrow">
-						WEB DEVELOPMENT / 2026
+						<span></span>
+						DIGITAL DEVELOPMENT / 2026
 					</p>
+
 					<h1 class="hero__title">
-						Разработка сайтов
-						<span>нового поколения</span>
+						<span>Разработка</span>
+						<span>сайтов нового</span>
+						<span class="hero__title-accent">поколения</span>
 					</h1>
+
 					<p class="hero__text">
-						Создаю современные, быстрые и адаптивные сайты,
-						которые помогают бизнесу выглядеть сильнее
-						и работать эффективнее.
+						Современные технологии. Чистый код.
+						Максимальный результат.
 					</p>
+
 					<div class="hero__actions">
+
 						<a class="button button--primary" href="#contacts">
 							Обсудить проект
+							<span>→</span>
 						</a>
+
 						<a class="button button--secondary" href="#portfolio">
 							Мои работы
 						</a>
+
 					</div>
+
 				</div>
 
-				<div class="hero__visual" aria-hidden="true">
-					<div class="hero__sphere"></div>
-					<div class="hero__screen">
-						<p>CYBER SYSTEM</p>
-						<span>
-							BUILD THE FUTURE
-						</span>
+
+
+			</div>
+
+
+			<div class="hero__stats">
+
+				<div class="container hero__stats-inner">
+
+					<div class="stat">
+						<strong>150+</strong>
+						<span>проектов</span>
 					</div>
+
+					<div class="stat">
+						<strong>5+</strong>
+						<span>лет опыта</span>
+					</div>
+
+					<div class="stat">
+						<strong>99%</strong>
+						<span>довольных клиентов</span>
+					</div>
+
+					<div class="stat">
+						<strong>24/7</strong>
+						<span>поддержка</span>
+					</div>
+
 				</div>
+
 			</div>
-			<div class="container hero__stats">
-				<div class="stat">
-					<strong>10+</strong>
-					<span>проектов</span>
-				</div>
-				<div class="stat">
-					<strong>100%</strong>
-					<span>адаптив</span>
-				</div>
-				<div class="stat">
-					<strong>24/7</strong>
-					<span>сайт работает</span>
-				</div>
+
+
+			<div class="hero__stripe" aria-hidden="true">
+				CREATE • INNOVATE • INSPIRE • CREATE • INNOVATE • INSPIRE •
 			</div>
+
 		</section>
+
 
 		<section class="about section" id="about">
 			<div class="container">
+
 				<div class="section-heading">
 					<span class="section-heading__number">01</span>
 					<p class="section-heading__label">Обо мне</p>
 				</div>
 
 				<div class="about__grid">
+
 					<div class="about__content">
-						<h2 class="section-title">Создаю сайты, которые <span>работают</span></h2>
-						<p>Я занимаюсь веб-разработкой и создаю
-							современные сайты для бизнеса,
-							личных брендов и проектов.</p>
+						<h2 class="section-title">
+							Создаю сайты, которые <span>работают</span>
+						</h2>
+
 						<p>
-							Для меня важны не только внешний вид,
-							но и скорость, удобство,
-							адаптивность и понятная структура.
+							Я занимаюсь веб-разработкой и создаю современные сайты
+							для бизнеса, личных брендов и проектов.
+						</p>
+
+						<p>
+							Для меня важны не только внешний вид, но и скорость,
+							удобство, адаптивность и понятная структура.
 						</p>
 					</div>
+
 					<div class="about__cards">
 						<article class="info-card">
 							<strong>HTML</strong>
 							<p>Семантическая структура</p>
 						</article>
+
 						<article class="info-card">
 							<strong>CSS</strong>
 							<p>Современный адаптив</p>
 						</article>
+
 						<article class="info-card">
 							<strong>JS</strong>
 							<p>Интерактивные элементы</p>
 						</article>
+
 						<article class="info-card">
 							<strong>Git</strong>
 							<p>Контроль версий</p>
 						</article>
 					</div>
+
 				</div>
 			</div>
 		</section>
 
 
-		<section class="sevices section" id="services">
+		<section class="services section" id="services">
 			<div class="container">
-				<div class="section-heading__number">
+				<div class="section-heading">
 					<span class="section-heading__number">02</span>
 					<p class="section-heading__label">Услуги</p>
 				</div>
 
 				<h2 class="section-title">Что я <span>делаю</span></h2>
 
-				<div class="""services__grid">
+				<div class="services__grid">
 
-					<arcticle class="service-card">
+					<article class="service-card">
 						<span class="service-card__number">01</span>
 
 						<h3>Landing Page</h3>
@@ -161,7 +218,7 @@
 							услуги или рекламной кампании.</p>
 
 						<a href="#contacts">Подробнее →</a>
-					</arcticle>
+					</article>
 
 					<article class="service-card">
 						<span class="service-card__number">02</span>
@@ -405,7 +462,8 @@
 		<div class="container footer__inner">
 
 			<a class="logo" href="#hero">
-				CYBER<span>LIME</span>
+				<span class="logo__icon">ϟ</span>
+				<span class="logo__text">CYBER<span>LIME</span></span>
 			</a>
 
 			<p>
